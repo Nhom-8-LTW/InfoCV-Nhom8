@@ -1,0 +1,4 @@
+# Chặn chạy PHP trong thư mục upload
+<FilesMatch "\.(php|phtml|phar)$">
+  Require all denied
+</FilesMatch>

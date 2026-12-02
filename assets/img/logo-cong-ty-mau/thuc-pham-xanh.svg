@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><rect width="200" height="200" fill="#fff"/>
+<circle cx="100" cy="76" r="60" fill="#ECFCCB"/>
+<path d="M100 128C64 112 56 74 74 40c22 10 42 34 26 88z" fill="#65A30D"/>
+<path d="M100 128c36-16 44-54 26-88-22 10-42 34-26 88z" fill="#16A34A"/>
+<path d="M100 128V62" stroke="#ECFCCB" stroke-width="5" stroke-linecap="round"/>
+<circle cx="136" cy="102" r="12" fill="#F97316"/><path d="M136 90c2-6 6-8 10-8" stroke="#166534" stroke-width="3" fill="none" stroke-linecap="round"/>
+<text x="100" y="166" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="24" fill="#166534">THỰC PHẨM</text>
+<text x="100" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="20" fill="#16A34A" letter-spacing="6">XANH</text></svg>

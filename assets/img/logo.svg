@@ -1,0 +1,12 @@
+<svg class="logo-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 58" width="240" height="58" fill="none" role="img" aria-label="InfoCV – Career Platform">
+  <defs>
+    <linearGradient id="cG1" x1="6" y1="12" x2="36" y2="48" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="100%" stop-color="#F97316"/></linearGradient>
+    <linearGradient id="vG1" x1="19" y1="38" x2="49" y2="14" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#F97316"/><stop offset="100%" stop-color="#FBBF24"/></linearGradient>
+  </defs>
+  <path d="M35.6 16.2 A18 18 0 1 0 35.6 43.8" stroke="url(#cG1)" stroke-width="6.5" stroke-linecap="round"/>
+  <path d="M19 30 L28 38.5 L48 14" stroke="url(#vG1)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="25" cy="22.5" r="3.6" fill="#FB923C"/>
+  <path d="M51 5.5 Q51 9.5 55 9.5 Q51 9.5 51 13.5 Q51 9.5 47 9.5 Q51 9.5 51 5.5 Z" fill="#F59E0B"/>
+  <text x="66" y="34" font-family="'Plus Jakarta Sans', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="27" font-weight="800" letter-spacing="-0.8"><tspan fill="#FFFFFF">Info</tspan><tspan fill="#FB923C">CV</tspan></text>
+  <text x="67" y="48" font-family="'Plus Jakarta Sans', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#C9D7E6" letter-spacing="1.8">CAREER PLATFORM</text>
+</svg>

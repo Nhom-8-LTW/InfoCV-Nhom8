@@ -1,0 +1,3 @@
+# Trang 404 tiếng Việt cho đường dẫn không tồn tại.
+# LƯU Ý: nếu đổi tên thư mục "infocv" thì sửa đường dẫn dưới đây cho khớp.
+ErrorDocument 404 /infocv/404.php

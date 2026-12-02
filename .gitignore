@@ -1,0 +1,11 @@
+# Cache tự sinh
+cache/*.json
+# File người dùng tải lên khi chạy thử (giữ ảnh/logo demo và CV mẫu)
+uploads/**/*
+!uploads/**/
+!uploads/**/.htaccess
+!uploads/**/demo-*
+!uploads/cv/mau-cv.pdf
+
+# Mật khẩu email / cấu hình riêng từng máy – không đẩy lên GitHub
+config.local.php

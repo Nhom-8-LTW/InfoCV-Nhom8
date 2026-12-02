@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><defs><linearGradient id="b" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#0F766E"/><stop offset="1" stop-color="#14B8A6"/></linearGradient></defs>
+<rect width="200" height="200" fill="#fff"/><circle cx="100" cy="76" r="60" fill="url(#b)"/>
+<path d="M60 104V50h20a16 16 0 0 1 0 32H60" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M110 104V52l28 52V50" fill="none" stroke="#CCFBF1" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="148" cy="38" r="6" fill="#FDE68A"/><circle cx="160" cy="54" r="4" fill="#FDE68A" opacity=".8"/><circle cx="164" cy="72" r="3" fill="#FDE68A" opacity=".6"/>
+<text x="100" y="166" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="20" fill="#0F766E">PHƯƠNG NAM SỐ</text>
+<text x="100" y="188" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="13" fill="#64748B" letter-spacing="3">DIGITAL BANK</text></svg>
